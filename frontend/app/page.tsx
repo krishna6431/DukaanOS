@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const modules = [
   "Inventory",
   "Billing and GST invoices",
@@ -16,6 +18,11 @@ export default function Home() {
         <p className="subtext">
           Built for small shopkeepers and Instagram sellers: inventory, billing,
           orders, payments, customers, reports, and AI that does the boring work.
+        </p>
+        <p>
+          <Link className="cta-link" href="/dashboard">
+            Open the dashboard
+          </Link>
         </p>
       </section>
 

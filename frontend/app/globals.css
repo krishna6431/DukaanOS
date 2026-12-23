@@ -57,3 +57,136 @@ h1 {
   font-size: 18px;
   margin: 0;
 }
+
+.cta-link {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: #ea580c;
+  color: white;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+}
+
+.sidebar {
+  padding: 32px 24px;
+  background: #1f2937;
+  color: #f9fafb;
+}
+
+.brand {
+  color: white;
+  font-size: 24px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.shop-name {
+  margin: 8px 0 32px;
+  color: #d1d5db;
+}
+
+.nav-list {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.nav-link-active {
+  background: #ea580c;
+  color: white;
+  font-weight: 700;
+}
+
+.dashboard-main {
+  padding: 40px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dashboard-title {
+  font-size: clamp(32px, 4vw, 48px);
+}
+
+.status-pill {
+  padding: 8px 12px;
+  border: 1px solid #fed7aa;
+  border-radius: 999px;
+  background: white;
+  color: #9a3412;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 32px 0 16px;
+}
+
+.stat-card,
+.panel {
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 12px 32px rgba(234, 88, 12, 0.08);
+}
+
+.stat-label {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.stat-value {
+  margin: 10px 0 4px;
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.stat-hint,
+.empty-state {
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-main {
+    padding: 24px 20px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+  }
+}
