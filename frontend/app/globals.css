@@ -190,3 +190,86 @@ h1 {
     flex-direction: column;
   }
 }
+
+.onboarding-form {
+  display: grid;
+  gap: 20px;
+  max-width: 560px;
+  margin-top: 40px;
+  padding: 28px;
+  background: white;
+  border: 1px solid #fed7aa;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(234, 88, 12, 0.08);
+}
+
+.onboarding-form label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.onboarding-form input[type="text"],
+.onboarding-form input:not([type]) {
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  font: inherit;
+  font-weight: 400;
+}
+
+.onboarding-form fieldset {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.onboarding-form legend {
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.onboarding-form .choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #fed7aa;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+.onboarding-form .choice small {
+  display: block;
+  margin-top: 2px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.onboarding-form button {
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+  justify-self: start;
+}
+
+.onboarding-form button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.secondary-link {
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: white;
+  color: #9a3412;
+  font-weight: 700;
+}

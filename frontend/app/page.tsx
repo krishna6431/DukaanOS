@@ -20,6 +20,9 @@ export default function Home() {
           orders, payments, customers, reports, and AI that does the boring work.
         </p>
         <p>
+          <Link className="cta-link" href="/onboarding">
+            Set up your shop
+          </Link>{" "}
           <Link className="cta-link" href="/dashboard">
             Open the dashboard
           </Link>
